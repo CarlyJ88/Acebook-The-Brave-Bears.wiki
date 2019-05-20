@@ -4,7 +4,7 @@
 * It connects through GitHub straight away
 
 ## We have chosen to go with Heroku because:
-* It seems easier to use -
+* It seems easier to use
 * Found good tutorial and good documentation
 * The benefits of using AWS over Heroku don’t seem relevant to our project:
  - cost: we don’t expect to incur costs with either
