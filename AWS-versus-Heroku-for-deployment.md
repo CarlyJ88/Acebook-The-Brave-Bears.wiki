@@ -3,11 +3,6 @@
 * Seems to follow a simple process and the documentation looks good (easy to read)
 * it connects through GitHub straight away
 
-## How to connect project to Heroku
-* Start by looking at Heroku CLI in the documentation
-* use brew install heroku/brew/heroku command
-* 
-
 ## We have chosen to go with Heroku because:
 * it seems easier to use -
 * found good tutorial and good documentation
