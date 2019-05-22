@@ -16,4 +16,4 @@ Next Steps for the 2 day Sprint
 --> As a bear, incase bear-booked is hacked I want my password encrypted.
 
 - Look further into testing with rails
-- REACH GOAL: And function for user to be able to sing in.
+- REACH GOAL: And function for user to be able to sign out.
