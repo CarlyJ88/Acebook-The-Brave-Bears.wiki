@@ -7,4 +7,5 @@ Next Steps
 - Delete comment link - to be specific to user
 - HTML and CSS 😄 
 - Sign up email must be unique
+- Implement sign out feature
 - Users can update posts
