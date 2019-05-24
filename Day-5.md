@@ -6,7 +6,7 @@ What have we done?
 
 Next Steps:
 - Finish sign out feature code.
-- Users can edit posts??
+- Users can edit posts
 - MORE STYLING!
 - Make sure test coverage is 100% :)
 - Post timeline feature test 
