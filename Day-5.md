@@ -10,3 +10,4 @@ Next Steps:
 - MORE STYLING!
 - Make sure test coverage is 100% :)
 - Post timeline feature test 
+- validate email feature 
