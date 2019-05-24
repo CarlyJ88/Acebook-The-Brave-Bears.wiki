@@ -9,3 +9,4 @@ Next Steps:
 - Users can edit posts??
 - MORE STYLING!
 - Make sure test coverage is 100% :)
+- Post timeline feature test 
