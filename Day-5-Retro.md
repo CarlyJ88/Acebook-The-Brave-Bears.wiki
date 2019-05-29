@@ -1,0 +1,1 @@
+![retro](https://github.com/shektor/acebook-team-process/blob/master/20190524_1.jpg)
