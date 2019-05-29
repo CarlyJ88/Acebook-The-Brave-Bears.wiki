@@ -2,7 +2,10 @@ What we done?
 
 - Create account/sign up page
 - Understanding connections between route, model and controller files
+
 ![MVC Model](https://github.com/shektor/acebook-team-process/blob/master/20190521_1.jpg)
+
+![Routing through rails](https://github.com/shektor/acebook-team-process/blob/master/20190521_2.jpg)
 
 - Automatic deployment to Heroku
 - Wrote out first set of tests
