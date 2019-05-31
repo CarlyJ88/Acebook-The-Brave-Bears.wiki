@@ -4,4 +4,4 @@ We have kept track of our team discussions, stand-ups, retro's and bear drawings
 
 Please use the links to the right-side to view commentary and pictures of our progress.
 
-![bear](https://en.wikipedia.org/wiki/Boo-Boo_Bear#/media/File:Boo-Boo_Bear.png)
+![bear](https://sketchok.com/images/articles/01-cartoons/000-va/156/16.jpg)
